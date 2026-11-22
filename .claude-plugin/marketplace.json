@@ -87,6 +87,16 @@
       },
       "source": "./plugins/xai-voice",
       "category": "ai-tooling"
+    },
+    {
+      "name": "sys-update",
+      "description": "Discover and safely update all system and global developer packages, runtimes, and CLI tools installed on a macOS or Linux machine (Homebrew, mas, apt/dnf/pacman/flatpak/snap, Python pip --user/uv/pipx, Go GOBIN binaries, Rust rustup/cargo, npm/pnpm/yarn/bun, Ruby gems, Flutter/Dart, .NET tools, Composer, gh extensions, mise/asdf). Ships a deterministic discovery script (sys-discover.sh) that prevents active-terminal crashes, PEP 668 and pip upper-bound constraint breakage, local/dirty Go binary clobbering, git-pinned Cargo overwrites, and Homebrew Ruby Cellar rdoc plugin corruption.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Chad Neal"
+      },
+      "source": "./plugins/sys-update",
+      "category": "dev-environment"
     }
   ]
 }
